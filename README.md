@@ -8,8 +8,8 @@ Atualmente curso Ciência da Computação no UNIPÊ e atuo como desenvolvedora b
 
 | Área | Tecnologias |
 |---|---|
-| Backend | Python, Django, Java, Spring Boot |
-| Banco de dados | SQL, PostgreSQL, MySQL |
+| Backend | Python, Django, C |
+| Banco de dados | PostgreSQL, MySQL |
 | Frontend | HTML, CSS, JavaScript |
 | Ferramentas | Git, GitHub, Docker |
 | Fundamentos | Linguagem C, lógica de programação, modelagem de dados |
