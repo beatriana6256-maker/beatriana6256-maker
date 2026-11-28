@@ -1,16 +1,27 @@
-## Hi there 👋
+# Olá, eu sou Ana Beatriz!
 
-<!--
-**beatriana6256-maker/beatriana6256-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Estudante de Ciência da Computação | Desenvolvimento Backend**
 
-Here are some ideas to get you started:
+Atualmente curso Ciência da Computação no UNIPÊ e atuo como desenvolvedora backend na Fábrica de Software. Tenho interesse em lógica de programação, APIs, bancos de dados e arquitetura de software, além de conhecimentos em desenvolvimento frontend adquiridos em projetos acadêmicos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias e conhecimentos
+
+| Área | Tecnologias |
+|---|---|
+| Backend | Python, Django, Java, Spring Boot |
+| Banco de dados | SQL, PostgreSQL, MySQL |
+| Frontend | HTML, CSS, JavaScript |
+| Ferramentas | Git, GitHub, Docker |
+| Fundamentos | Linguagem C, lógica de programação, modelagem de dados |
+
+## Projetos e experiências
+
+- **Light Cakes — [Confeitaria](https://github.com/beatriana6256-maker/Confeitaria):** aplicação web de encomendas com personalização de bolos, cálculo dinâmico de preços e armazenamento local.
+- **Fábrica de Software:** experiência em desenvolvimento backend e trabalho em equipes de software.
+- **NASA Space Apps Challenge:** participação em projetos colaborativos de tecnologia e análise de dados.
+
+## Atualmente
+
+Estou aprofundando meus conhecimentos em desenvolvimento backend, APIs REST e bancos de dados, enquanto continuo praticando frontend e boas práticas de desenvolvimento de software.
+
+> Este perfil reúne projetos acadêmicos, experiências práticas e minha evolução como desenvolvedora.
